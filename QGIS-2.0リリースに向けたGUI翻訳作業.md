@@ -12,7 +12,7 @@
 
     git clone https://github.com/username/Quantum-GIS.git
 
-3. ja_ts_20ブランチに移動する。
+3. ja_ts_20ブランチに切り替える。
 
     cd Quantum-GIS  
     git checkout ja_ts_20
@@ -39,7 +39,7 @@
 
     git remote add upstream https://github.com/qgis-jp/Quantum-GIS.git
 
-2. ja_ts_20ブランチに移動する。
+2. ja_ts_20ブランチに切り替える。
 
     git checkout ja_ts_20
 
