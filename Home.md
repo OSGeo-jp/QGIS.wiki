@@ -1,4 +1,4 @@
-Welcome to the Quantum-GIS wiki!
+Welcome to the QGIS wiki!
 
-* [QGIS 2.0リリースに向けたGUI翻訳作業](wiki/QGIS 2.0リリースに向けたGUI翻訳作業)
+* [翻訳作業への参加方法](wiki/翻訳作業への参加方法)
 * [翻訳辞書](wiki/翻訳辞書)
